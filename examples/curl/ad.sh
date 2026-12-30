@@ -5,4 +5,4 @@ set -euo pipefail
 
 curl -sS --fail-with-body -G "https://api.piloterr.com/v2/riyasewana/ad" \
   -H "x-api-key: ${PILOTERR_API_KEY}" \
-  --data-urlencode query=https://riyasewana.com/buy/toyota-aqua-sale-malabe-12838676
+  --data-urlencode query=https://riyasewana.com/buy/suzuki-every-sale-veyangoda-12880239

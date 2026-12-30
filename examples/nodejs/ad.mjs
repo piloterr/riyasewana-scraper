@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node ad.mjs
 
 const params = new URLSearchParams({
-  "query": "https://riyasewana.com/buy/toyota-aqua-sale-malabe-12838676",
+  "query": "https://riyasewana.com/buy/suzuki-every-sale-veyangoda-12880239",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/riyasewana/ad?${params}`, {

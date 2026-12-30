@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php ad.php
 
 $params = http_build_query([
-    'query' => 'https://riyasewana.com/buy/toyota-aqua-sale-malabe-12838676',
+    'query' => 'https://riyasewana.com/buy/suzuki-every-sale-veyangoda-12880239',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/riyasewana/ad?' . $params);

@@ -14,7 +14,7 @@ public class AdExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://riyasewana.com/buy/toyota-aqua-sale-malabe-12838676");
+        String query = "query=" + enc("https://riyasewana.com/buy/suzuki-every-sale-veyangoda-12880239");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/riyasewana/ad?" + query))

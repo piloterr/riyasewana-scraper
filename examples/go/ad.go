@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://riyasewana.com/buy/toyota-aqua-sale-malabe-12838676")
+	params.Set("query", "https://riyasewana.com/buy/suzuki-every-sale-veyangoda-12880239")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/riyasewana/ad?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
